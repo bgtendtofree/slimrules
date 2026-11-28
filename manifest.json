@@ -41,10 +41,10 @@
       "type": "domain"
     },
     "cn_ip": {
-      "count": 7331,
+      "count": 7333,
       "mihomo_mrs": "mihomo/ip/cn_ip.mrs",
       "mihomo_text": "mihomo/ip/cn_ip.txt",
-      "sha256": "d5d99f0c15ce58020cfe0dafd6b0b6a476eff5e979c5b1b9b79f9b2fc68d3dd2",
+      "sha256": "ba90d65a8058c72e5040c44a508d9356072702950434d10f5fd9a9785ddaf66d",
       "surge": "surge/ip/cn_ip.list",
       "type": "ip"
     },
@@ -73,10 +73,10 @@
       "type": "ip"
     },
     "proxy": {
-      "count": 26566,
+      "count": 26571,
       "mihomo_mrs": "mihomo/domain/proxy.mrs",
       "mihomo_text": "mihomo/domain/proxy.txt",
-      "sha256": "363800ee3b4732e7184850622d40b945ac4921777a84ddff11e9d50501914e55",
+      "sha256": "37481c866a3b35cfe0af45b4138fffc8b42cf2921d6c719a8868fc42037f16f6",
       "surge": "surge/domainset/proxy.list",
       "type": "domain"
     },
