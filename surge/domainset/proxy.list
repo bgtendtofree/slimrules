@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26571
-# SHA256: 37481c866a3b35cfe0af45b4138fffc8b42cf2921d6c719a8868fc42037f16f6
+# Count: 26572
+# SHA256: 2036ef8313542a32302742f9719f854f8553f98f15966a4ff5db8466d2af784b
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -21043,6 +21043,7 @@ zftksc.launches.appsflyersdk.com
 .snjulebu.com
 .snk-corp.co.jp
 .snk-corp.info
+.snkesports.com
 .snkplaymore.info
 .snmc.io
 .snow.me
