@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26572
-# SHA256: 2036ef8313542a32302742f9719f854f8553f98f15966a4ff5db8466d2af784b
+# Count: 26573
+# SHA256: 2115519b8f5be84c5c36444ba9ca68af44f45942488c2811270bc2d489a86820
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -1444,6 +1444,7 @@ zftksc.launches.appsflyersdk.com
 .alibabacloud.com.my
 .alibabacloud.com.sg
 .alibabacloud.com.tw
+.alibabacloudsso.com
 .alicloud.com
 .alienware.ae
 .alienware.at
