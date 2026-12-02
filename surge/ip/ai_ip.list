@@ -1,7 +1,7 @@
 # Name: slimrules - ai_ip
 # Description: OpenAI ChatGPT Voice official IP ranges and custom AI CIDRs
-# Count: 572
-# SHA256: 92be50f607524948e251b13dff0cbb84e9d9710f5fea2c1fb76f823aec339f1e
+# Count: 573
+# SHA256: eb4353310afb79250ed4fc7a8c7e2ab181327f0d07ca2e95b5e4602d664fd089
 IP-CIDR,4.150.28.152/32,no-resolve
 IP-CIDR,4.150.48.254/32,no-resolve
 IP-CIDR,4.151.50.34/32,no-resolve
@@ -153,6 +153,7 @@ IP-CIDR,20.113.210.48/32,no-resolve
 IP-CIDR,20.114.70.148/32,no-resolve
 IP-CIDR,20.118.36.228/32,no-resolve
 IP-CIDR,20.118.174.239/32,no-resolve
+IP-CIDR,20.120.83.0/32,no-resolve
 IP-CIDR,20.124.184.226/32,no-resolve
 IP-CIDR,20.124.193.23/32,no-resolve
 IP-CIDR,20.125.96.144/32,no-resolve
