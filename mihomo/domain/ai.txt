@@ -22,6 +22,8 @@ production-openaicom-storage.azureedge.net
 servd-anthropic-website.b-cdn.net
 +.agentclientprotocol.com
 +.ai.com
++.ai.meta.com
++.aidemos.meta.com
 +.ant.dev
 +.anthropic.com
 +.anthropic.team
@@ -113,6 +115,7 @@ servd-anthropic-website.b-cdn.net
 +.kiro.dev
 +.langchain.com
 +.liveperson.net
++.llama.com
 +.lmstudio.ai
 +.lovart.ai
 +.lpsnmedia.net
@@ -163,6 +166,7 @@ servd-anthropic-website.b-cdn.net
 +.tripo3d.ai
 +.turn.livekit.cloud
 +.typesafe.ai
++.vibes.ai
 +.windsurf.build
 +.windsurf.com
 +.x.ai
