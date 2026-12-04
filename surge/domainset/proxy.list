@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26573
-# SHA256: 2115519b8f5be84c5c36444ba9ca68af44f45942488c2811270bc2d489a86820
+# Count: 26576
+# SHA256: f5a05b3dd437319908dd11e8ba990b135fa9207f6dbc2cb9d579664cba63bc49
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -18071,6 +18071,7 @@ zftksc.launches.appsflyersdk.com
 .paywb.com
 .paywb.ru
 .payypal.com
+.payzonaecom.com
 .pbabes.com
 .pbjar1205.pro
 .pbs.org
@@ -23739,6 +23740,7 @@ zftksc.launches.appsflyersdk.com
 .viber.co
 .viber.com
 .viber.me
+.vibes.ai
 .victimsofcommunism.org
 .vid.me
 .vidble.com
@@ -25981,6 +25983,7 @@ zftksc.launches.appsflyersdk.com
 .yb-payment.ru
 .yccdn.ru
 .yclients.com
+.yclients.ru
 .ycombinator.com
 .ydb.tech
 .ydn.com.tw
