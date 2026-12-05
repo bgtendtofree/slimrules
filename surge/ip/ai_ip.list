@@ -1,7 +1,7 @@
 # Name: slimrules - ai_ip
 # Description: OpenAI ChatGPT Voice official IP ranges and custom AI CIDRs
-# Count: 591
-# SHA256: 7e7261914b3930aca980659ce3ef6beb12c975620e12fef86cd3eace6a611cf5
+# Count: 598
+# SHA256: 52d73e363175324568d6fee6a3cfa0a83095bd064a2a0be5fb7fb4da311cba9d
 IP-CIDR,4.150.28.152/32,no-resolve
 IP-CIDR,4.150.48.254/32,no-resolve
 IP-CIDR,4.151.50.34/32,no-resolve
@@ -378,6 +378,7 @@ IP-CIDR,52.180.153.90/32,no-resolve
 IP-CIDR,52.182.134.239/32,no-resolve
 IP-CIDR,52.187.232.160/32,no-resolve
 IP-CIDR,52.188.65.158/32,no-resolve
+IP-CIDR,52.188.105.61/32,no-resolve
 IP-CIDR,52.188.151.95/32,no-resolve
 IP-CIDR,52.190.199.20/32,no-resolve
 IP-CIDR,52.225.92.238/32,no-resolve
@@ -498,6 +499,8 @@ IP-CIDR,134.138.49.230/32,no-resolve
 IP-CIDR,134.138.49.233/32,no-resolve
 IP-CIDR,134.138.50.85/32,no-resolve
 IP-CIDR,134.138.50.120/31,no-resolve
+IP-CIDR,134.138.50.163/32,no-resolve
+IP-CIDR,134.138.50.173/32,no-resolve
 IP-CIDR,134.138.50.190/32,no-resolve
 IP-CIDR,134.138.50.236/32,no-resolve
 IP-CIDR,134.138.52.114/32,no-resolve
@@ -523,10 +526,14 @@ IP-CIDR,158.158.47.203/32,no-resolve
 IP-CIDR,158.158.50.123/32,no-resolve
 IP-CIDR,158.158.54.76/32,no-resolve
 IP-CIDR,158.158.72.151/32,no-resolve
+IP-CIDR,158.158.72.175/32,no-resolve
+IP-CIDR,158.158.72.202/32,no-resolve
 IP-CIDR,158.158.96.28/32,no-resolve
 IP-CIDR,158.158.98.53/32,no-resolve
 IP-CIDR,158.158.101.5/32,no-resolve
 IP-CIDR,158.158.104.5/32,no-resolve
+IP-CIDR,172.128.34.220/31,no-resolve
+IP-CIDR,172.128.34.224/31,no-resolve
 IP-CIDR,172.132.24.11/32,no-resolve
 IP-CIDR,172.166.108.88/32,no-resolve
 IP-CIDR,172.167.99.101/32,no-resolve
