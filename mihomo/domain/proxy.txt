@@ -17582,6 +17582,7 @@ zftksc.launches.appsflyersdk.com
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
 +.openapiservice.com
@@ -20284,6 +20285,7 @@ zftksc.launches.appsflyersdk.com
 +.search.aol.com
 +.search.com
 +.search.xxx
++.searchgpt.com
 +.searchlightpictures.com
 +.searx.me
 +.seasidestory.tokyo

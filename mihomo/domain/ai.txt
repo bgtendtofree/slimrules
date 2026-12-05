@@ -7,6 +7,8 @@ copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
 http-intake.logs.us5.datadoghq.com
 o1158394.ingest.us.sentry.io
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 openai.qualtrics.com
@@ -142,6 +144,7 @@ servd-anthropic-website.b-cdn.net
 +.openai.com
 +.openai.com.cdn.cloudflare.net
 +.openai.org
++.openaimerge.com
 +.openart.ai
 +.openclaw.ai
 +.opencode.ai
@@ -155,6 +158,7 @@ servd-anthropic-website.b-cdn.net
 +.poecdn.net
 +.pplx.ai
 +.qoder.com
++.searchgpt.com
 +.sider.ai
 +.sora.com
 +.spicywriter.com
