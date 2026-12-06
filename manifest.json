@@ -73,10 +73,10 @@
       "type": "ip"
     },
     "proxy": {
-      "count": 26581,
+      "count": 26587,
       "mihomo_mrs": "mihomo/domain/proxy.mrs",
       "mihomo_text": "mihomo/domain/proxy.txt",
-      "sha256": "eb76e2c797734803a531880595a1b792be6d33c3ea842e86b2b2db04f1f10ee1",
+      "sha256": "2f84c58623c4006fd986ba9dbdc32a51633bcfe69ade950cdfe59cdcecfdeef8",
       "surge": "surge/domainset/proxy.list",
       "type": "domain"
     },

@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26581
-# SHA256: eb76e2c797734803a531880595a1b792be6d33c3ea842e86b2b2db04f1f10ee1
+# Count: 26587
+# SHA256: 2f84c58623c4006fd986ba9dbdc32a51633bcfe69ade950cdfe59cdcecfdeef8
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -4870,6 +4870,9 @@ zftksc.launches.appsflyersdk.com
 .bybit.biz
 .bybit.cloud
 .bybit.com
+.bybit.eu
+.bybit.kz
+.bybit.org
 .bybitglobal.com
 .bycbe.com
 .bycsi.com
@@ -8880,7 +8883,9 @@ zftksc.launches.appsflyersdk.com
 .fetlife.com
 .ff.im
 .ffacebook.com
+.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 .ffddff.com
+.ffe390afd658c19dcbf707e0597b846d.de
 .fffdm.com
 .fffucked.com
 .fflick.com
@@ -25040,6 +25045,7 @@ zftksc.launches.appsflyersdk.com
 .wsjplus.com
 .wsjshop.com
 .wsjwine.com
+.wsot2022.com
 .wtfpass.com
 .wtfpeople.com
 .wtmobile.com
