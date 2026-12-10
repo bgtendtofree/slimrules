@@ -158,6 +158,8 @@ servd-anthropic-website.b-cdn.net
 +.poecdn.net
 +.pplx.ai
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.searchgpt.com
 +.sider.ai
 +.sora.com

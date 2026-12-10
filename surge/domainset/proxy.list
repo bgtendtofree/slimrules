@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26587
-# SHA256: 2f84c58623c4006fd986ba9dbdc32a51633bcfe69ade950cdfe59cdcecfdeef8
+# Count: 26589
+# SHA256: 1d767b608e867ba00233a3f2417b31696635352665a438c38b5d2e9f117a98b4
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -46,8 +46,8 @@ live-patreon-marketing.pantheonsite.io
 medone-education.thieme.com
 muse.jhu.edu
 nbbb1bb7.pmhcjk.com
-ntp-c.colorado.edu
 ntp.time.nl
+ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp1.ntp-servers.net
 ntp1.time.nl
@@ -86,13 +86,15 @@ rsshub.umzzz.com
 rsshub.woodland.cafe
 rsshub2.asailor.org
 scholar.google.cn
+stdtime.gov.hk
 straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 supercell.helpshift.com
+time.chu.nrc.ca
+time.hko.hk
+time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 ubisoft.siteintercept.qualtrics.com
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 vsmarketplacebadge.apphb.com
 widgets.stripst.com
 wrds-www.wharton.upenn.edu
@@ -17140,7 +17142,6 @@ zftksc.launches.appsflyersdk.com
 .ntp.t.ring.gr.jp
 .ntp.tohoku.ac.jp
 .ntp.tut.ac.jp
-.ntp.ufe.cz
 .ntp0.ring.gr.jp
 .ntp1.jst.mfeed.ad.jp
 .ntp1.plala.or.jp
@@ -19355,6 +19356,8 @@ zftksc.launches.appsflyersdk.com
 .qwant.de
 .qwant.fr
 .qwant.it
+.qwen.ai
+.qwenlm.ai
 .qysg.cc
 .qysg7.buzz
 .qysg8.buzz
@@ -22560,7 +22563,6 @@ zftksc.launches.appsflyersdk.com
 .time-messenger.ru
 .time.com
 .time.gov
-.time.nrc.ca
 .timefxapp.com
 .timelinestoryteller.com
 .timerbank.ru

@@ -1,7 +1,7 @@
 # Name: slimrules - ai
 # Description: Non-Google international AI services (OpenAI, Anthropic, Perplexity, xAI, Cursor, etc.)
-# Count: 179
-# SHA256: 6d7cd579210686eea40e170bc22ce050bc04896b8e54bc7ca0bdc3e90c403f4d
+# Count: 181
+# SHA256: 0fb07d355e208b200131a8a4ba940fc2c6e93000f363057268bc6da4da937ab7
 browser-intake-datadoghq.com
 cloud.zed.dev
 copilot-proxy.githubusercontent.com
@@ -162,6 +162,8 @@ servd-anthropic-website.b-cdn.net
 .poecdn.net
 .pplx.ai
 .qoder.com
+.qwen.ai
+.qwenlm.ai
 .searchgpt.com
 .sider.ai
 .sora.com
