@@ -9,10 +9,10 @@
       "type": "domain"
     },
     "ai_ip": {
-      "count": 843,
+      "count": 865,
       "mihomo_mrs": "mihomo/ip/ai_ip.mrs",
       "mihomo_text": "mihomo/ip/ai_ip.txt",
-      "sha256": "72c80ef88f49943d30a688a6c6580d5ef92e242b2d2dffe9ed4128124d56dfdf",
+      "sha256": "07ad48ebd3d2eb6789022e294f3944857ad986fc58eb35a178916420c40aa38e",
       "surge": "surge/ip/ai_ip.list",
       "type": "ip"
     },
