@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26589
-# SHA256: 1d767b608e867ba00233a3f2417b31696635352665a438c38b5d2e9f117a98b4
+# Count: 26590
+# SHA256: 583483fce2da38af0eec4cb78e5c717794dc8448fdd6fbd5382262ca7eed39d2
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -4831,6 +4831,7 @@ zftksc.launches.appsflyersdk.com
 .buycheapbeatsdreuk.com
 .buydrdrebeatbox.com
 .buyfast-paysmart.net
+.buygpt.pro
 .buyingfacebooklikes.com
 .buyitnow.com
 .buyitnow.net
