@@ -144,6 +144,7 @@ servd-anthropic-website.b-cdn.net
 +.openai.com
 +.openai.com.cdn.cloudflare.net
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.openart.ai
 +.openclaw.ai
@@ -166,6 +167,7 @@ servd-anthropic-website.b-cdn.net
 +.sora.com
 +.spicywriter.com
 +.syntx.ai
++.tabbit.ai
 +.talkai.info
 +.tapnow.ai
 +.themeforest.net
