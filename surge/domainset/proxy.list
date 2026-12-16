@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26591
-# SHA256: 3949d0cad8fe295e6070fe8b42ee8b28f2754be87483c160552c3abc36f90104
+# Count: 26594
+# SHA256: b5303e1459d25d36d5be42341a62537c8b7e328588d8822bec3fc976ee04a00d
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -1419,6 +1419,7 @@ zftksc.launches.appsflyersdk.com
 .alexanderstreet.com
 .alfa.me
 .alfabank.ru
+.alfabank.sale
 .alfabank.st
 .alfadirect.ru
 .alfera.com.hk
@@ -21939,6 +21940,7 @@ zftksc.launches.appsflyersdk.com
 .t-ofp.ru
 .t-pulse.ru
 .t-splines.com
+.t-static-wv.ru
 .t-static.ru
 .t-stekovka.ru
 .t-tech.dev
@@ -22050,6 +22052,7 @@ zftksc.launches.appsflyersdk.com
 .taylorfrancis.com
 .tb-esim.ru
 .tb.pro
+.tb.ru
 .tbank-online.com
 .tbank.ru
 .tbcollege.org

@@ -193,6 +193,7 @@ www.recaptcha.net
 +.doubleclick-cn.net
 +.doubleclick.cn
 +.doubleclick.com
++.doubleclick.ne.jp
 +.doubleclick.net
 +.episodic.com
 +.fastlane.ci
@@ -681,6 +682,7 @@ www.recaptcha.net
 +.xplr.co
 +.youtu.be
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube.ae
 +.youtube.al
