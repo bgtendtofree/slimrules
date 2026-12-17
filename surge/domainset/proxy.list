@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26601
-# SHA256: 37e8ed051079c69829987f568a7f539e7a5976a190897c55c2054be631a919a3
+# Count: 26603
+# SHA256: 0592df34283b52ff3d9ebdcc36fd74c590836cda8b8a14284091fa0c8b22e9f6
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -17594,6 +17594,7 @@ zftksc.launches.appsflyersdk.com
 .open.firstory.me
 .openai.com
 .openai.org
+.openaifoundation.org
 .openaimerge.com
 .openamt.com
 .openapiplatform.com
@@ -21955,6 +21956,7 @@ zftksc.launches.appsflyersdk.com
 .t66y.com
 .taa-usa.org
 .taaze.tw
+.tabbit.ai
 .taboola.com
 .tabooporn.tv
 .tabooporns.com
