@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26658
-# SHA256: 7b5961c152fae6ee22401168c9ffedf7079e3bbd20a716d907a82fb3f068fe97
+# Count: 26659
+# SHA256: ad8cc1bf7d31ba7de6dcf47eb8d3cad9275798c9cbc4b3d90589119bfc093597
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -13080,6 +13080,7 @@ zftksc.launches.appsflyersdk.com
 .itnel.com
 .itools.info
 .itripto.com
+.itsacg.com
 .itsbetterwhenyouwinit.com
 .itsfuck.com
 .itshidden.com
