@@ -33,6 +33,7 @@ servd-anthropic-website.b-cdn.net
 +.anythingllm.com
 +.arena.ai
 +.artificialanalysis.ai
++.bolt.new
 +.cerebras.ai
 +.chat.com
 +.chatbotclaude.com
@@ -119,6 +120,9 @@ servd-anthropic-website.b-cdn.net
 +.liveperson.net
 +.llama.com
 +.lmstudio.ai
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.lpsnmedia.net
 +.magnific.com
@@ -166,6 +170,8 @@ servd-anthropic-website.b-cdn.net
 +.sider.ai
 +.sora.com
 +.spicywriter.com
++.suno.ai
++.suno.com
 +.syntx.ai
 +.tabbit.ai
 +.talkai.info
@@ -176,6 +182,8 @@ servd-anthropic-website.b-cdn.net
 +.turn.livekit.cloud
 +.typesafe.ai
 +.undetectable.ai
++.v0.app
++.v0.dev
 +.vibes.ai
 +.windsurf.build
 +.windsurf.com
