@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26702
-# SHA256: 56281c48593c10292a83f7c8071d11d534e2e923192960daa014aa73ae369483
+# Count: 26703
+# SHA256: 79a598a1863edb3acbb3b8ce81e54c89773412d275bfe471f12df009feefe320
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -24259,6 +24259,7 @@ zftksc.launches.appsflyersdk.com
 .voicettank.org
 .vokevr.com
 .vol.moe
+.volna.top
 .volvo
 .volvo-truck.nl
 .volvo.ca
