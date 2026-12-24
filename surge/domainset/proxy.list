@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26703
-# SHA256: 79a598a1863edb3acbb3b8ce81e54c89773412d275bfe471f12df009feefe320
+# Count: 26686
+# SHA256: ff46e0868295b82fac7c510e05033323b8055953bdef633b8ec7b482a938c9c7
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -337,7 +337,6 @@ zftksc.launches.appsflyersdk.com
 .24hrs.ca
 .24porn.com
 .24porn.pro
-.265.com
 .265sdwe3.com
 .2789av.com
 .27mmwmmw.top
@@ -972,6 +971,7 @@ zftksc.launches.appsflyersdk.com
 .adinst.com
 .admeld.com
 .admetrica.ru
+.admin.recaptcha.net
 .admob-cn.com
 .admob.com
 .adobe-aemassets-value.com
@@ -1946,10 +1946,13 @@ zftksc.launches.appsflyersdk.com
 .apexlegends.com
 .apexprint.com.hk
 .api-extractor.com
+.api-secure.recaptcha.net
+.api-verify.recaptcha.net
 .api.ai
 .api.moomoobull.com
 .api.news
 .api.palworldgame.com
+.api.recaptcha.net
 .api.shuaiapi.com
 .apiary.io
 .apiauto.ru
@@ -2326,7 +2329,6 @@ zftksc.launches.appsflyersdk.com
 .appmediagroup.com
 .approvedusedbmw.com
 .apps.evozi.com
-.apps5.oingo.com
 .appshopper.com
 .appsmail.ru
 .appsocks.net
@@ -2774,7 +2776,6 @@ zftksc.launches.appsflyersdk.com
 .av6k.com
 .av6k.vip
 .avaaz.org
-.avail.googleflights.net
 .avangard.ru
 .avast.com
 .avatara.com
@@ -5727,7 +5728,6 @@ zftksc.launches.appsflyersdk.com
 .click-sec.com
 .click-url.com
 .clickedu.co.uk
-.clickserve.cc-dt.com
 .climate-server.com
 .cline.bot
 .clinica-tibet.ru
@@ -6413,7 +6413,6 @@ zftksc.launches.appsflyersdk.com
 .dart.dev
 .dartlang.org
 .dartpad.dev
-.dartsearch-cn.net
 .dartsearch.net
 .darwindimensions.com
 .darwinsource.com
@@ -10357,7 +10356,6 @@ zftksc.launches.appsflyersdk.com
 .gongkou-cc.sbs
 .gonglchuangl.net
 .gongm.in
-.gongyichuangyi.net
 .gonike.com
 .gonzo-movies.com
 .gonzo.com
@@ -10600,9 +10598,7 @@ zftksc.launches.appsflyersdk.com
 .googleadservices-cn.com
 .googleadservices.com
 .googleanalytics.com
-.googleapis-cn.com
 .googleapis.com
-.googleapps-cn.com
 .googleapps.com
 .googlearth.com
 .googleartproject.com
@@ -10623,7 +10619,6 @@ zftksc.launches.appsflyersdk.com
 .googlefiber.com
 .googlefiber.net
 .googlefinland.com
-.googleflights-cn.net
 .googlegroups.com
 .googlehosted.com
 .googleideas.com
@@ -10799,11 +10794,9 @@ zftksc.launches.appsflyersdk.com
 .gshow.com.br
 .gslink.us
 .gsrc.io
-.gstatic-cn.com
 .gstatic.com
 .gsuite.com
 .gt536.top
-.gtm.oasisfeng.com
 .gtricks.com
 .gtv.org
 .gtv1.org
@@ -10842,9 +10835,7 @@ zftksc.launches.appsflyersdk.com
 .gvlib.com
 .gvm.com.tw
 .gvt0.com
-.gvt1-cn.com
 .gvt1.com
-.gvt2-cn.com
 .gvt2.com
 .gvt3.com
 .gvt5.com
@@ -11382,7 +11373,6 @@ zftksc.launches.appsflyersdk.com
 .hjb246.top
 .hjb7e9.top
 .hk-pub.com
-.hk.chinamobile.com
 .hk.gradconnection.com
 .hk.jiepang.com
 .hk01.com
@@ -19315,7 +19305,6 @@ zftksc.launches.appsflyersdk.com
 .qiangwaikan.com
 .qiangyou.org
 .qianmo.tw
-.qiao-cn.com
 .qinav.com
 .qingse.one
 .qise100.com
@@ -19339,7 +19328,6 @@ zftksc.launches.appsflyersdk.com
 .qorno.com
 .qporno.xxx
 .qprize.com
-.qpx.googleflights.net
 .qq.co.za
 .qq33qq.com
 .qqbs.asia
@@ -19659,8 +19647,6 @@ zftksc.launches.appsflyersdk.com
 .rebates.jp
 .rebirth-fy.com
 .rebrandly.com
-.recaptcha-cn.net
-.recaptcha.net
 .recelebrity.com
 .reckitt.net
 .reckittbenckiser.com
@@ -21864,7 +21850,6 @@ zftksc.launches.appsflyersdk.com
 .supersexeamateur.com
 .supersrv.de
 .superstation.com.tw
-.supertop.co
 .superuser.com
 .supervpn.net
 .superzooi.com
@@ -25187,7 +25172,6 @@ zftksc.launches.appsflyersdk.com
 .www.antd.org
 .www.aolnews.com
 .www.cmoinc.org
-.www.destinationurl.com
 .www.eastturkistan.net
 .www.gmiddle.com
 .www.gmiddle.net
@@ -25198,7 +25182,6 @@ zftksc.launches.appsflyersdk.com
 .www.moztw.org
 .www.oxid.it
 .www.powerpointninja.com
-.www.pxcc.com
 .www.s4miniarchive.com
 .www.sb
 .www.tablesgenerator.com
