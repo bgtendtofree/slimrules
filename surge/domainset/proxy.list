@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26686
-# SHA256: ff46e0868295b82fac7c510e05033323b8055953bdef633b8ec7b482a938c9c7
+# Count: 26691
+# SHA256: 99160022e97b578a8cb111a349e8eae4d3d622f5a38f91f19c690968b405f1fe
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -3749,6 +3749,7 @@ zftksc.launches.appsflyersdk.com
 .binance.vision
 .binanceapi.com
 .binancecnt.com
+.binancefuture.com
 .binanceru.net
 .binancezh.be
 .binancezh.biz
@@ -6705,6 +6706,7 @@ zftksc.launches.appsflyersdk.com
 .delltechnologies.com
 .delltechnologiescapital.com
 .delltechnologiesworld.com
+.delta-dubbing.online
 .deltacredit.ru
 .deluxe.com.hk
 .delvenetworks.com
@@ -19676,6 +19678,7 @@ zftksc.launches.appsflyersdk.com
 .redditspace.com
 .redditstatic.com
 .redditstatus.com
+.reddituploads.com
 .redfaptube.com
 .redgifs.com
 .redhat.com
@@ -23710,6 +23713,7 @@ zftksc.launches.appsflyersdk.com
 .veporn.com
 .vepornhd.club
 .veporno.net
+.vercel-analytics.com
 .vercel-dns.com
 .vercel-insights.com
 .vercel-status.com
@@ -23719,6 +23723,7 @@ zftksc.launches.appsflyersdk.com
 .vercel.com
 .vercel.dev
 .vercel.events
+.vercel.link
 .vercel.live
 .vercel.pub
 .vercel.sh
