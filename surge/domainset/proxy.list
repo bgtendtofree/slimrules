@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26691
-# SHA256: 99160022e97b578a8cb111a349e8eae4d3d622f5a38f91f19c690968b405f1fe
+# Count: 26692
+# SHA256: 43952ed540a9aac3b3261b66e15c56a6db7c3a72d18a13e79998eeed68f54b83
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -24760,6 +24760,7 @@ zftksc.launches.appsflyersdk.com
 .weldberies.ru
 .weldberres.ru
 .weldberric.ru
+.welib.gl
 .wellberes.ru
 .wellberies.ru
 .wellfuckedwife.com
