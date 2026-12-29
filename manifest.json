@@ -41,10 +41,10 @@
       "type": "domain"
     },
     "cn_ip": {
-      "count": 5147,
+      "count": 5144,
       "mihomo_mrs": "mihomo/ip/cn_ip.mrs",
       "mihomo_text": "mihomo/ip/cn_ip.txt",
-      "sha256": "01b8a9b845e3e36e5b02bf25d6eb37ca057e1bc1e0fd7b6d6b91fe1ce726c1bf",
+      "sha256": "4a0e0a05f6e9c4885c5b38d14a610cdb1351c09e8b3fa2b02de98b259cd48f02",
       "surge": "surge/ip/cn_ip.list",
       "type": "ip"
     },
