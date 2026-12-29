@@ -1,7 +1,7 @@
 # Name: slimrules - cn_ip
 # Description: China mainland IPv4 (chnroutes2) and IPv6 (china-operator-ip) CIDR ranges
-# Count: 5146
-# SHA256: 89229e940a33e46a61d78f25f1573bd046ed1941916551d5245a17fa26fb892d
+# Count: 5147
+# SHA256: 01b8a9b845e3e36e5b02bf25d6eb37ca057e1bc1e0fd7b6d6b91fe1ce726c1bf
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -4878,6 +4878,7 @@ IP-CIDR6,2408:8a00:c000::/36
 IP-CIDR6,2408:8a00:d000::/37
 IP-CIDR6,2408:8a00:e000::/35
 IP-CIDR6,2408:8a01::/36
+IP-CIDR6,2408:8a01:a0ff::/48
 IP-CIDR6,2408:8a02:b110::/44
 IP-CIDR6,2408:8a02:b120::/44
 IP-CIDR6,2408:8a03:ef00::/40

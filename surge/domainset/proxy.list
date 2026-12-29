@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26728
-# SHA256: ccb5d1022755495cab8a6b0ea9f1b1f7f258adc755ce4da3a9b2e3e3665204a6
+# Count: 26745
+# SHA256: b0126ab067d18564fc5644151702ac239f4e4094879f2d8984b15006dfa354ca
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -19747,6 +19747,7 @@ zftksc.launches.appsflyersdk.com
 .regiongold.com
 .registerhulu.com
 .registeridm.com
+.regprivate.ru
 .reiporno.com
 .relateiq.com
 .religionnews.com
@@ -21716,6 +21717,7 @@ zftksc.launches.appsflyersdk.com
 .steemit.com
 .steezylist.com
 .steganos.com
+.stel.com
 .stellasora.global
 .stellasora.jp
 .stepdaughter.love
@@ -23580,6 +23582,7 @@ zftksc.launches.appsflyersdk.com
 .v2.hysteria.network
 .v2ex.co
 .v2ex.com
+.v2ex.pro
 .v2fly.org
 .v2ph.com
 .v2ray.com
@@ -26317,11 +26320,16 @@ zftksc.launches.appsflyersdk.com
 .youtube.co.id
 .youtube.co.il
 .youtube.co.in
+.youtube.co.it
 .youtube.co.jp
 .youtube.co.ke
 .youtube.co.kr
 .youtube.co.ma
+.youtube.co.me
+.youtube.co.ni
+.youtube.co.nl
 .youtube.co.nz
+.youtube.co.rs
 .youtube.co.th
 .youtube.co.tz
 .youtube.co.ug
@@ -26339,6 +26347,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.com.br
 .youtube.com.by
 .youtube.com.co
+.youtube.com.cy
 .youtube.com.do
 .youtube.com.ec
 .youtube.com.ee
@@ -26352,6 +26361,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.com.hr
 .youtube.com.jm
 .youtube.com.jo
+.youtube.com.kh
 .youtube.com.kw
 .youtube.com.lb
 .youtube.com.lv
@@ -26384,6 +26394,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.cz
 .youtube.de
 .youtube.dk
+.youtube.ec
 .youtube.ee
 .youtube.es
 .youtube.fi
@@ -26392,8 +26403,10 @@ zftksc.launches.appsflyersdk.com
 .youtube.gr
 .youtube.gt
 .youtube.hk
+.youtube.hn
 .youtube.hr
 .youtube.hu
+.youtube.id
 .youtube.ie
 .youtube.in
 .youtube.iq
@@ -26404,6 +26417,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.kr
 .youtube.kz
 .youtube.la
+.youtube.li
 .youtube.lk
 .youtube.lt
 .youtube.lu
@@ -26445,6 +26459,7 @@ zftksc.launches.appsflyersdk.com
 .youtube.ug
 .youtube.uy
 .youtube.vn
+.youtubebrandcast.com
 .youtubecisco.com
 .youtubeeducation.com
 .youtubefanfest.com
@@ -26457,6 +26472,8 @@ zftksc.launches.appsflyersdk.com
 .youtubego.in
 .youtubekids.com
 .youtubemobilesupport.com
+.youtubemusic.com
+.youtubetv.com
 .youversion.com
 .youversionapi.com
 .youwin.com
