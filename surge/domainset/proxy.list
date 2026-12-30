@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26745
-# SHA256: b0126ab067d18564fc5644151702ac239f4e4094879f2d8984b15006dfa354ca
+# Count: 26751
+# SHA256: b70dd7c6f6ca106273aeb73a047ddbb8716497820a926f6fa7cab8b9cbc1b256
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -12615,6 +12615,7 @@ zftksc.launches.appsflyersdk.com
 .institut-tibetain.org
 .instituteofwar.org
 .insuyo.xyz
+.int-azure-api.net
 .intagram.com
 .intagrm.com
 .intc.com
@@ -16459,6 +16460,7 @@ zftksc.launches.appsflyersdk.com
 .namethatpornad.com
 .namu.wiki
 .nan-net.com
+.nano.org
 .nanopool.org
 .nantobank.co.jp
 .nanyang.com
@@ -21645,6 +21647,7 @@ zftksc.launches.appsflyersdk.com
 .starott.com
 .starp2p.com
 .starplus.com
+.starrails.com
 .starship-ent.com
 .starsze.icu
 .start.com
@@ -23526,6 +23529,7 @@ zftksc.launches.appsflyersdk.com
 .usvimosquito.com
 .usvimosquitoproject.com
 .utdstc.com
+.utopia.cool
 .utopianpal.com
 .uug22.com
 .uug23.com
@@ -24242,6 +24246,7 @@ zftksc.launches.appsflyersdk.com
 .vmwservices.com
 .vmwxw.com
 .vnanchoi.ca
+.vneshtbank.ru
 .vnet.link
 .vnware.net
 .voa.gov
@@ -25006,6 +25011,7 @@ zftksc.launches.appsflyersdk.com
 .wimpmusic.com
 .windows
 .windows-int.net
+.windows-ppe.net
 .windows.com
 .windows.net
 .windows.nl
