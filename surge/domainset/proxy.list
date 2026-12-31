@@ -1,7 +1,7 @@
 # Name: slimrules - proxy
 # Description: Common non-CN domains matched at domain layer to avoid premature DNS lookup
-# Count: 26751
-# SHA256: b70dd7c6f6ca106273aeb73a047ddbb8716497820a926f6fa7cab8b9cbc1b256
+# Count: 26758
+# SHA256: ddee7a3843ff58913c39d0d946016a3ddea038b8d54f1ccfc8d7ef25b7e74605
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
 adobeereg.com
@@ -1024,6 +1024,7 @@ zftksc.launches.appsflyersdk.com
 .ads-pixiv.net
 .ads-twitter.com
 .adsadvisor.io
+.adsbygoogle.com
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
@@ -4058,6 +4059,7 @@ zftksc.launches.appsflyersdk.com
 .blurams.com
 .blylq.buzz
 .blz-contentstack.com
+.blzstatic.com
 .bm-bank.ru
 .bmdru.com
 .bmi.ir
@@ -17263,6 +17265,7 @@ zftksc.launches.appsflyersdk.com
 .nudelive.com
 .nudematurewomenpics.com
 .nudemilfporn.com
+.nudeov.com
 .nudes7.com
 .nudespree.com
 .nudeteen.org
@@ -19186,6 +19189,7 @@ zftksc.launches.appsflyersdk.com
 .prostores.com
 .prostudiobeatscybersale.com
 .prothots.com
+.protobuf.dev
 .proton.me
 .protondb.com
 .protonmail.ch
@@ -20376,6 +20380,7 @@ zftksc.launches.appsflyersdk.com
 .screenwisetrendspanel.com
 .screw-my-wife.com
 .scribd.com
+.scriptcat.org
 .scripts-for-ucoz.ru
 .scriptspot.com
 .scrolller.com
@@ -23032,6 +23037,7 @@ zftksc.launches.appsflyersdk.com
 .tsundora.com
 .tsuradou.noonvob.com
 .tsyum.com
+.tt.ru
 .tt1069.com
 .ttcdn-us.com
 .ttl.com.tw
@@ -25129,6 +25135,7 @@ zftksc.launches.appsflyersdk.com
 .wordpress.tv
 .work2icu.org
 .workatruna.com
+.workbuddy.ai
 .workerempowerment.org
 .workers.dev
 .workplace.com

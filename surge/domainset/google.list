@@ -1,7 +1,7 @@
 # Name: slimrules - google
 # Description: Full Google ecosystem including YouTube, Gemini, AI Studio, DeepMind, and Google AI
-# Count: 867
-# SHA256: 52949e062160bd599f642fd9bea6c028aa93ac910244960bd51ea7c696cedfe7
+# Count: 869
+# SHA256: dc3f5361b2d54a1ec2f323eceb070a7f0979751a4813b13ff3e3bdbb68b31f2c
 apps5.oingo.com
 avail.googleflights.net
 clickserve.cc-dt.com
@@ -33,6 +33,7 @@ www.recaptcha.net
 .admeld.com
 .admob-cn.com
 .admob.com
+.adsbygoogle.com
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
@@ -491,6 +492,7 @@ www.recaptcha.net
 .googlefiber.com
 .googlefiber.net
 .googlefinland.com
+.googlegroups.com
 .googlemail.com
 .googlemaps.com
 .googleoptimize-cn.com

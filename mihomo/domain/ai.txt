@@ -188,6 +188,7 @@ servd-anthropic-website.b-cdn.net
 +.vibes.ai
 +.windsurf.build
 +.windsurf.com
++.workbuddy.ai
 +.x.ai
 +.youmind.ai
 +.youmind.com
