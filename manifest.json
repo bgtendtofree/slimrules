@@ -33,18 +33,18 @@
       "type": "domain"
     },
     "cn": {
-      "count": 108151,
+      "count": 108198,
       "mihomo_mrs": "mihomo/domain/cn.mrs",
       "mihomo_text": "mihomo/domain/cn.txt",
-      "sha256": "5ace92e6179306c67a9564278c665dac172116bad877089e908d5b36e3030347",
+      "sha256": "b33844977ee0eecccc69aeb5526050004c0cb44d0734bac09ce1f0da8d8ae529",
       "surge": "surge/domainset/cn.list",
       "type": "domain"
     },
     "cn_ip": {
-      "count": 5165,
+      "count": 5157,
       "mihomo_mrs": "mihomo/ip/cn_ip.mrs",
       "mihomo_text": "mihomo/ip/cn_ip.txt",
-      "sha256": "3b73dcb5eac04e2cb387fa563c26083996cab144739172e5eb05dcfe84c8f5dd",
+      "sha256": "9f9fc44fbc569a543f2fa76f6eacf7d1dad5bfb741633ae109905b8e1f83d8c8",
       "surge": "surge/ip/cn_ip.list",
       "type": "ip"
     },
